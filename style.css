@@ -1,0 +1,47 @@
+@font-face {
+  font-family: TThovesBold; /* set name */
+  src: url(fonts/TT_Hoves_Pro_Trial_Bold.ttf);
+}
+@font-face {
+  font-family: TThovesLight; /* set name */
+  src: url(fonts/TT_Hoves_Pro_Trial_ExtraLight.ttf);
+}
+:root {
+  --color-primary: #bad7ec;
+}
+
+.BlueOutline{
+    border: var(--color-primary);
+    border-style: solid;
+    width: 30vh;
+    height: 3vh ;
+    margin: 1vh 1vh 1vh 1vh;
+    font-family: TThovesLight;
+}
+.BlueBackground{
+    background-color: var(--color-primary);
+    border: none;
+    width: 10vh;
+    height: 3vh;
+    font-family: TThovesBold;
+}
+#messageContainer{
+    display: flex;
+    flex-direction: column; 
+    width: 52vh;
+    height: 50vh;
+    font-family: TThovesLight;
+}
+.MSG{
+    outline: 3px solid #bad7ec;
+    padding: 3px 3px 3px 3px;
+    margin-bottom: 1em;
+    margin-right: 1em;
+    border-radius: 5%;
+}
+.UserMSG{
+    align-self: flex-end;   
+}
+.ServerMSG{
+    align-self: flex-start;
+}
